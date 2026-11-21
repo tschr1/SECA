@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SECA Portfolio — Service & Extra-Curricular</title>
-  <meta name="description" content="SECA Portfolio: Service & Extra-Curricular Activities log and reflections." />
+  <title>Extra-Curricular Activities — Teoman</title>
+  <meta name="description" content="Extra-curricular activities from Year 12 and Year 13, including practice hours, projects and reflections." />
   <style>
 :root{
   --bg:#F8FAFC;                 /* very light academic background */
@@ -100,7 +100,7 @@
       padding:8px 12px;
       border-radius:999px;
       border:1px solid rgba(255,255,255,.12);
-      background:
+      background: var(--panel);
       color: var(--muted);
       font-size:13px;
       width:fit-content;
@@ -161,7 +161,7 @@
       border-radius:999px;
       border:1px solid rgba(255,255,255,.12);
       background: rgba(255,255,255,.05);
-      color: rgba(255,255,255,.82);
+      color: var(--text);
     }
     .activity h3{margin:10px 0 6px; font-size:16px;}
     .activity p{margin:0; color:var(--muted); font-size:13px;}
@@ -172,7 +172,7 @@
       gap:10px;
     }
     .barrow{display:grid; grid-template-columns: 140px 1fr 70px; gap:10px; align-items:center;}
-    .barrow .label{color:rgba(255,255,255,.82); font-size:13px;}
+    .barrow .label{color:var(--text); font-size:13px;}
     .track{
       height:12px;
       border-radius:999px;
@@ -210,7 +210,7 @@
       font-size:13px;
       vertical-align:top;
     }
-    th{color:rgba(255,255,255,.85); text-align:left; background: rgba(255,255,255,.05);}
+    th{color:var(--text); text-align:left; background: rgba(255,255,255,.05);}
     tr:last-child td{border-bottom:none;}
     td{color:var(--muted);}
 
@@ -260,17 +260,17 @@
         <div>
           <div style="font-size:14px;">Teoman</div>
           <div style="font-size:12px; color: var(--muted); margin-top:2px;">
-            SECA Portfolio • Service & Extra-Curricular Activities
+            SECA Portfolio • Extra-Curricular Activities
           </div>
         </div>
       </div>
 
     <nav class="links" aria-label="Primary">
       <a href="#overview">Overview</a>
-      <a href="#log">Hours Log</a>
+      <a href="#log">Year 12</a>
+      <a href="#year13">Year 13</a>
       <a href="#reflections">Reflections</a>
       <a href="service.html">Service</a>
-    <a href="Evidence.html">Evidence</a>
     </nav>
 
 
@@ -281,16 +281,16 @@
   <main class="wrap">
     <section class="hero" id="overview">
       <div class="card hero-main">
-        <div class="kicker"><span class="dot"></span> SECA Portfolio (2025–2026)</div>
-        <h1>Service & Extra-Curricular Activities</h1>
+        <div class="kicker"><span class="dot"></span> SECA Portfolio (Year 12–Year 13 • Present)</div>
+        <h1>Extra-Curricular Activities</h1>
         <p class="sub">
-          This page tracks my SECA hours and what I learned from each activity. It includes totals,
-          reflections, goals, and evidence placeholders.
+          This page records my extra-curricular activities from Year 12 through summer 2026 and into Year 13,
+          including practice hours, technical projects, reflections and future goals. Service activities are recorded on a separate page.
         </p>
 
         <div class="hero-actions">
           <a class="btn primary" href="#log">View Hours</a>
-          <a class="btn" href="#reflections">Read Reflections</a>
+          <a class="btn" href="#year13">Year 13 Activities</a>
         </div>
       </div>
 
@@ -298,7 +298,7 @@
         <div class="mini">
           <h3>Student Info</h3>
           <p><span class="muted">Name:</span> Teoman</p>
-          <p><span class="muted">Year/Class:</span> 12S</p>
+          <p><span class="muted">Year/Class:</span> Year 13 (previously 12S)</p>
           <p><span class="muted">School:</span> English School of Kyrenia</p>
         </div>
 
@@ -307,7 +307,7 @@
           <div class="stat-grid">
             <div class="stat">
               <strong id="totalHours">—</strong>
-              <span>Total Hours Logged</span>
+              <span>Extra-Curricular Hours (minimum)</span>
             </div>
             <div class="stat">
               <strong id="topActivity">—</strong>
@@ -319,7 +319,7 @@
         <div class="mini">
           <h3>Focus This Term</h3>
           <p class="muted">
-            Improve consistency, track weekly progress, and add evidence after each milestone.
+            Improve consistency, track weekly progress, and reflect on each milestone.
           </p>
         </div>
       </aside>
@@ -327,8 +327,8 @@
 
     <section id="log">
       <div class="section-head">
-        <h2>Hours Log</h2>
-        <p>Four activities with total time spent. Bars show proportion of total hours.</p>
+        <h2>Year 12 — Extra-Curricular Activities (2025–2026)</h2>
+        <p>My original Year 12 activities. Bars show the relative hours spent on each activity.</p>
       </div>
 
       <div class="card pad">
@@ -336,28 +336,28 @@
           <!-- Guitar -->
           <div class="barrow">
             <div class="label"> Guitar</div>
-            <div class="track"><div class="fill" data-hours="125"></div></div>
+            <div class="track"><div class="fill" data-period="year12" data-label="Guitar" data-hours="125"></div></div>
             <div class="val"><span class="hours">125</span> hrs</div>
           </div>
 
           <!-- Tennis -->
           <div class="barrow">
             <div class="label"> Tennis</div>
-            <div class="track"><div class="fill" data-hours="50"></div></div>
+            <div class="track"><div class="fill" data-period="year12" data-label="Tennis" data-hours="50"></div></div>
             <div class="val"><span class="hours">50</span> hrs</div>
           </div>
 
           <!-- Gym -->
           <div class="barrow">
             <div class="label">Fitness</div>
-            <div class="track"><div class="fill" data-hours="115"></div></div>
+            <div class="track"><div class="fill" data-period="year12" data-label="Fitness" data-hours="115"></div></div>
             <div class="val"><span class="hours">115</span> hrs</div>
           </div>
 
           <!-- Coding -->
           <div class="barrow">
             <div class="label"> Coding</div>
-            <div class="track"><div class="fill" data-hours="30"></div></div>
+            <div class="track"><div class="fill" data-period="year12" data-label="Coding" data-hours="30"></div></div>
             <div class="val"><span class="hours">30</span> hrs</div>
           </div>
         </div>
@@ -400,9 +400,79 @@
       </div>
     </section>
 
+
+    <section id="year13">
+      <div class="section-head">
+        <h2>Summer 2026 – Year 13 (Present)</h2>
+        <p>Additional activities since Year 12. Bars use the minimum reported hours; activities without recorded hours are shown separately.</p>
+      </div>
+      <div class="card pad">
+        <div class="bars">
+          <div class="barrow">
+            <div class="label">Guitar</div>
+            <div class="track"><div class="fill" data-period="year13" data-label="Guitar" data-hours="120"></div></div>
+            <div class="val">120+ hrs</div>
+          </div>
+          <div class="barrow">
+            <div class="label">Fitness</div>
+            <div class="track"><div class="fill" data-period="year13" data-label="Fitness" data-hours="50"></div></div>
+            <div class="val">50 hrs</div>
+          </div>
+          <div class="barrow">
+            <div class="label">Electronics</div>
+            <div class="track"><div class="fill" data-period="year13" data-label="Electronics" data-hours="20"></div></div>
+            <div class="val">20+ hrs</div>
+          </div>
+          <div class="barrow">
+            <div class="label">AI Vision Assistant</div>
+            <div class="track"><div class="fill" data-period="year13" data-label="AI Vision Assistant" data-hours="40"></div></div>
+            <div class="val">40+ hrs</div>
+          </div>
+        </div>
+        <hr style="border:none;border-top:1px solid var(--line); margin:16px 0;">
+        <div class="grid">
+          <div class="card activity">
+            <span class="badge">Skill + Creativity</span>
+            <h3>Guitar — 120+ hrs</h3>
+            <p>Continued regular practice, refining technique and developing confidence through songs and rehearsals.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">Health + Resilience</span>
+            <h3>Fitness — 50 hrs</h3>
+            <p>Continued strength and conditioning training, with an emphasis on consistent sessions and gradual improvement.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">Practical + Technical Skills</span>
+            <h3>Electronics — 20+ hrs</h3>
+            <p>Gained hands-on experience with electronics, exploring components, circuits and practical problem-solving.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">Music + Creativity</span>
+            <h3>Music Production</h3>
+            <p>Exploring songwriting and creating music with digital audio tools, including experimenting with guitar recordings, sounds and arrangements. Hours to be logged.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">AI + Accessibility</span>
+            <h3>AI Vision Assistant — 40+ hrs</h3>
+            <p>Spent over 40 hours developing a Python application using YOLOv8n to detect individual objects that may obstruct a person's path. The project explores how real-time computer vision could assist safer navigation.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">Coding + Innovation</span>
+            <h3>Other Software Projects</h3>
+            <p>Developing practical software, including Kliniko, a clinic scheduling application, and other web projects. Separate hours have not yet been recorded.</p>
+          </div>
+          <div class="card activity">
+            <span class="badge">Engineering + Experimentation</span>
+            <h3>Arduino Projects</h3>
+            <p>Building and experimenting with microcontrollers, sensors and simple electronic devices, combining programming with hands-on construction. Included within electronics unless logged separately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="reflections">
       <div class="section-head">
-        <h2>Reflections</h2>
+        <h2>Reflections — Year 12</h2>
         <p>what I did, what I learned, and what’s next.</p>
       </div>
 
@@ -465,7 +535,7 @@
       </div>
 
       <div class="quote" style="margin-top:12px;">
-        <strong>:</strong>
+        <strong>Overall reflection</strong>
         <span class="muted">
           This SECA portfolio shows my commitment to long-term goals. Across sport, fitness, music, and coding.
           I developed consistency, and confidence by tracking my time and improving step-by-step.
@@ -473,15 +543,64 @@
       </div>
     </section>
 
-    
 
-        <p class="muted" style="margin:14px 0 0;">
-        </p>
+    <section id="year13-reflections">
+      <div class="section-head">
+        <h2>Reflections — Summer 2026 to Year 13</h2>
+        <p>How my skills and interests have developed since my Year 12 entries.</p>
+      </div>
+      <div class="two-col">
+        <div class="card pad">
+          <h3 style="margin:0 0 10px;">Guitar Reflection</h3>
+          <p class="muted">I dedicated <strong>over 120 hours</strong> to guitar, continuing to improve my technique, timing and ability to work through difficult passages.</p>
+          <ul class="list">
+            <li><strong>Skills developed:</strong> consistency, creativity and musical collaboration</li>
+            <li><strong>Challenge:</strong> maintaining quality while learning more demanding material</li>
+            <li><strong>Next goal:</strong> keep improving my repertoire and performance skills</li>
+          </ul>
+        </div>
+        <div class="card pad">
+          <h3 style="margin:0 0 10px;">Fitness Reflection</h3>
+          <p class="muted">I completed <strong>50 hours</strong> of fitness training, continuing to build strength and maintain good habits alongside my studies.</p>
+          <ul class="list">
+            <li><strong>Skills developed:</strong> discipline, resilience and time management</li>
+            <li><strong>Challenge:</strong> balancing workouts with academic commitments</li>
+            <li><strong>Next goal:</strong> track progress and stay consistent</li>
+          </ul>
+        </div>
+        <div class="card pad">
+          <h3 style="margin:0 0 10px;">Electronics Reflection</h3>
+          <p class="muted">I spent <strong>over 20 hours</strong> developing practical electronics experience. Working with components and circuits helped me connect theoretical ideas with hands-on learning.</p>
+          <ul class="list">
+            <li><strong>Skills developed:</strong> technical curiosity, troubleshooting and problem-solving</li>
+            <li><strong>Challenge:</strong> learning how different components work together</li>
+            <li><strong>Next goal:</strong> develop more complete electronics projects</li>
+          </ul>
+        </div>
+        <div class="card pad">
+          <h3 style="margin:0 0 10px;">Music Production Reflection</h3>
+          <p class="muted">Alongside playing guitar, I began exploring how to make music myself. Working with recording and music-production software has given me another way to develop ideas and express creativity.</p>
+          <ul class="list">
+            <li><strong>Skills developed:</strong> creativity, listening and experimentation</li>
+            <li><strong>Challenge:</strong> turning a musical idea into a complete arrangement</li>
+            <li><strong>Next goal:</strong> finish and document an original piece of music</li>
+          </ul>
+        </div>
+        <div class="card pad">
+          <h3 style="margin:0 0 10px;">AI Vision Assistant Reflection</h3>
+          <p class="muted">Over more than 40 hours, I built an application using the YOLOv8n object-detection model to recognise individual objects that could block someone's path. I wanted to explore how AI might make navigation more accessible, particularly for visually impaired people.</p>
+          <ul class="list">
+            <li><strong>Skills developed:</strong> Python, computer vision, testing and debugging</li>
+            <li><strong>Challenge:</strong> improving object recognition and making the system respond reliably</li>
+            <li><strong>How I approached it:</strong> tested the program repeatedly and refined the code</li>
+            <li><strong>Next goal:</strong> improve recognition and explore helpful user feedback</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <footer class="foot">
-       <span id="year"></span> Teo • SECA Portfolio • Built in HTML and CSS
+       <span id="year"></span> Teo • Extra-Curricular Portfolio • <a href="service.html" style="color:var(--accent);text-decoration:underline">View Service Activities</a>
     </footer>
   </main>
 
@@ -493,20 +612,22 @@
     const fills = Array.from(document.querySelectorAll(".fill"));
     const hours = fills.map(el => Number(el.dataset.hours || 0));
     const total = hours.reduce((a,b)=>a+b,0);
-
-    // set total + top activity
-    document.getElementById("totalHours").textContent = total + " hrs";
-    const labels = ["Guitar","Tennis","Fitness","Coding"];
-    let topIdx = 0;
-    for(let i=1;i<hours.length;i++) if(hours[i] > hours[topIdx]) topIdx = i;
-    document.getElementById("topActivity").textContent = labels[topIdx];
-
-    // pop up
-    fills.forEach((el, i) => {
-      const pct = total ? (hours[i] / total) * 115 : 0;
-      requestAnimationFrame(() => {
-        el.style.width = Math.max(2, pct) + "%";
-      });
+    // "Over" entries use their stated lower bounds, so the combined figure is approximate.
+    document.getElementById("totalHours").textContent = total + "+ hrs";
+    const activityTotals = {};
+    fills.forEach(el => {
+      const label = el.dataset.label;
+      activityTotals[label] = (activityTotals[label] || 0) + Number(el.dataset.hours || 0);
+    });
+    document.getElementById("topActivity").textContent = Object.keys(activityTotals)
+      .sort((a,b) => activityTotals[b] - activityTotals[a])[0];
+    // Compare bars within each school-year period, rather than mixing periods.
+    fills.forEach(el => {
+      const period = el.dataset.period;
+      const periodTotal = fills.filter(item => item.dataset.period === period)
+        .reduce((sum, item) => sum + Number(item.dataset.hours || 0), 0);
+      const pct = periodTotal ? (Number(el.dataset.hours || 0) / periodTotal) * 100 : 0;
+      requestAnimationFrame(() => { el.style.width = Math.max(2, pct) + "%"; });
     });
   </script>
 </body>
