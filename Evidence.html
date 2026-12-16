@@ -4,157 +4,167 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SECA Evidence</title>
+
   <style>
-  :root{
-  --bg:#F8FAFC;
-  --panel:#FFFFFF;
-  --text:#0F172A;
-  --muted:#475569;
-  --line:#E2E8F0;
+    :root {
+      --bg: #F8FAFC;
+      --panel: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --line: #E2E8F0;
+      --accent: #1D4ED8;
+      --accent2: #3B82F6;
+      --shadow: 0 10px 30px rgba(15,23,42,.08);
+      --r: 18px;
+      --max: 1000px;
+    }
 
-  --accent:#1D4ED8;
-  --accent2:#3B82F6;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-  --shadow: 0 10px 30px rgba(15,23,42,.08);
-  --r:18px;
-  --max: 1000px;
-}
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto;
+      color: var(--text);
+      background:
+        radial-gradient(700px 400px at 10% 0%, rgba(29,78,216,.06), transparent 60%),
+        radial-gradient(700px 400px at 90% 0%, rgba(59,130,246,.05), transparent 60%),
+        var(--bg);
+      line-height: 1.6;
+    }
 
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 40px 24px 60px;
+    }
 
-body{
-  margin:0;
-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto;
-  color:var(--text);
-  background:
-    radial-gradient(700px 400px at 10% 0%, rgba(29,78,216,.06), transparent 60%),
-    radial-gradient(700px 400px at 90% 0%, rgba(59,130,246,.05), transparent 60%),
-    var(--bg);
-  line-height:1.6;
-}
+    .muted { color: var(--muted); }
 
-/* Layout */
-.wrap{
-  max-width:var(--max);
-  margin:0 auto;
-  padding:40px 24px 60px;
-}
+    .nav {
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      z-index: 20;
+    }
 
-.muted{color:var(--muted)}
+    .nav-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
 
-/* NAV */
-.nav{
-  position:sticky;
-  top:0;
-  background:rgba(255,255,255,.85);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--line);
-  z-index:20;
-}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-.nav-inner{
-  max-width:var(--max);
-  margin:0 auto;
-  padding:14px 24px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
 
-.brand{
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
+    .btn {
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
 
-.logo{
-  width:34px;height:34px;
-  border-radius:10px;
-  background:linear-gradient(135deg,var(--accent),var(--accent2));
-}
+    .btn.primary {
+      border-color: transparent;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: white;
+    }
 
-/* Buttons */
-.btn{
-  border:1px solid var(--line);
-  background:white;
-  color:var(--text);
-  padding:10px 14px;
-  border-radius:14px;
-  font-weight:600;
-  font-size:14px;
-  transition:.2s ease;
-  cursor:pointer;
-}
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: var(--shadow);
+      padding: 26px;
+    }
 
-.btn:hover{
-  background:#F1F5F9;
-}
+    .grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
 
-.btn.primary{
-  border-color:transparent;
-  background:linear-gradient(135deg,var(--accent),var(--accent2));
-  color:white;
-}
+    .tile {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      background: white;
+      transition: .2s ease;
+    }
 
-/* Card */
-.card{
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:var(--r);
-  box-shadow:var(--shadow);
-  padding:26px;
-}
+    .tile:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(15,23,42,.08);
+    }
 
-/* Grid */
-.grid{
-  margin-top:24px;
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:18px;
-}
+    .tile img,
+    .tile video {
+      width: 100%;
+      display: block;
+    }
 
-/* Tiles */
-.tile{
-  border:1px solid var(--line);
-  border-radius:16px;
-  overflow:hidden;
-  background:white;
-  transition:.2s ease;
-}
+    .tile .cap {
+      padding: 12px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
 
-.tile:hover{
-  transform:translateY(-3px);
-  box-shadow:0 8px 20px rgba(15,23,42,.08);
-}
+    .year13 {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
 
-.tile img{
-  width:100%;
-  display:block;
-}
+    @media (max-width: 600px) {
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
 
-.tile .cap{
-  padding:12px;
-  font-size:13px;
-  color:var(--muted);
-  border-top:1px solid var(--line);
-}
-</style>
+      .wrap {
+        padding: 28px 16px 45px;
+      }
+    }
+  </style>
 </head>
-<body>
 
+<body>
   <header class="nav">
     <div class="nav-inner">
       <div class="brand">
         <div class="logo" aria-hidden="true"></div>
         <div>
           <div>SECA Evidence</div>
-          <div class="muted" style="font-size:12px;">Photos • screenshots • certificates • links</div>
+          <div class="muted" style="font-size:12px;">
+            Photos • screenshots • certificates • links
+          </div>
         </div>
       </div>
+
       <div style="display:flex; gap:10px; align-items:center;">
         <a class="btn" href="index.html">Back to Main</a>
-
         <button class="btn primary" onclick="window.print()">Print / Save PDF</button>
       </div>
     </div>
@@ -163,30 +173,54 @@ body{
   <main class="wrap">
     <div class="card">
       <h1>Evidence Gallery</h1>
-      <p class="muted"> <code>images/</code> folder.</p>
+      <p class="muted"><code>images/</code> folder.</p>
 
+      <h2>Year 12 Evidence</h2>
       <div class="grid">
+        <div class="tile">
+          <img src="images/guitar.jpeg" alt="Guitar evidence">
+          <div class="cap">Guitar practice log / performance photo</div>
+        </div>
 
-  <div class="tile">
-    <img src="images/guitar.jpeg" alt="Guitar evidence">
-    <div class="cap">Guitar practice log / performance photo</div>
-  </div>
+        <div class="tile">
+          <img src="images/tennis.jpg" alt="Tennis evidence">
+          <div class="cap">Tennis training / match photo</div>
+        </div>
 
-  <div class="tile">
-    <img src="images/tennis.jpg" alt="Tennis evidence">
-    <div class="cap">Tennis training / match photo</div>
-  </div>
+        <div class="tile">
+          <img src="images/gym.jpg" alt="Gym evidence">
+          <div class="cap">Workout log screenshot</div>
+        </div>
 
-  <div class="tile">
-    <img src="images/gym.jpg" alt="Gym evidence">
-    <div class="cap">Workout log screenshot</div>
-  </div>
+        <div class="tile">
+          <img src="images/python.jpeg" alt="Coding evidence">
+          <div class="cap">Screenshot of code / project</div>
+        </div>
+      </div>
 
-  <div class="tile">
-    <img src="images/python.jpeg" alt="Coding evidence">
-    <div class="cap">Screenshot of code / project</div>
-  </div>
+      <section class="year13">
+        <h2>Year 13 Evidence</h2>
+        <div class="grid">
+          <div class="tile">
+            <img src="Gym.jpeg" alt="Year 13 gym activity">
+            <div class="cap">Gym — Year 13</div>
+          </div>
 
-</div>
+          <div class="tile">
+            <video controls preload="metadata">
+              <source src="HailToTheKing.mp4" type="video/mp4">
+              Your browser does not support video playback.
+            </video>
+            <div class="cap">Guitar — Year 13 performance video</div>
+          </div>
 
-    
+          <div class="tile">
+            <img src="YOLO%208nv.JPEG" alt="YOLO object detector working">
+            <div class="cap">AI Vision Assistant — object detector running</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
